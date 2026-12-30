@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/Quasiflo/templatry/compare/v0.2.1...v0.2.2) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate zip to v9 [security] ([#67](https://github.com/Quasiflo/templatry/issues/67)) ([a5e3caa](https://github.com/Quasiflo/templatry/commit/a5e3caa1f67a7f1a310973f9968f5c14c8c9ad26))
+
 ## [0.2.1](https://github.com/Quasiflo/templatry/compare/v0.2.0...v0.2.1) (2026-10-05)
 
 
