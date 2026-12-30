@@ -8,6 +8,7 @@
 #! Caches
 .cache/
 .config/templatry.manifest.json
+.task/remote
 
 #! Generated
 .config/generated/
@@ -74,6 +75,10 @@ pitchfork.local.toml
 
 #! Fnox
 fnox.local.toml
+
+#! Opencode
+# Skills should be pinned & managed through mise, dart or other tools, not vendored manually
+.opencode/skills/**
 
 #! Caches
 .lycheecache
